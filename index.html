@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SAY NO TO DRUGS | Choose Life</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@300;400;700;900&amp;family=Inter:wght@300;400;600&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "background": "#0e0e0e",
+                      "error-dim": "#d73357",
+                      "on-tertiary-fixed": "#360600",
+                      "primary-fixed-dim": "#9c7eff",
+                      "error-container": "#a70138",
+                      "surface-container-low": "#131313",
+                      "on-primary-fixed-variant": "#32008a",
+                      "surface-tint": "#b6a0ff",
+                      "secondary-dim": "#00d4ec",
+                      "tertiary-dim": "#dc3300",
+                      "surface": "#0e0e0e",
+                      "secondary-fixed": "#26e6ff",
+                      "tertiary-fixed": "#ff9479",
+                      "surface-bright": "#2c2c2c",
+                      "surface-container-highest": "#262626",
+                      "on-secondary-fixed": "#003a42",
+                      "inverse-surface": "#fcf8f8",
+                      "on-tertiary": "#440900",
+                      "on-tertiary-container": "#000000",
+                      "outline-variant": "#494847",
+                      "secondary-fixed-dim": "#00d7f0",
+                      "inverse-primary": "#6834eb",
+                      "primary-fixed": "#a98fff",
+                      "on-error-container": "#ffb2b9",
+                      "on-primary-fixed": "#000000",
+                      "secondary": "#00e3fd",
+                      "surface-container-lowest": "#000000",
+                      "surface-variant": "#262626",
+                      "outline": "#777575",
+                      "on-error": "#490013",
+                      "on-background": "#ffffff",
+                      "tertiary-container": "#fc3c00",
+                      "tertiary": "#ff7350",
+                      "surface-dim": "#0e0e0e",
+                      "tertiary-fixed-dim": "#ff7d5c",
+                      "primary": "#b6a0ff",
+                      "surface-container-high": "#201f1f",
+                      "on-surface-variant": "#adaaaa",
+                      "primary-container": "#a98fff",
+                      "primary-dim": "#7e51ff",
+                      "on-primary-container": "#280072",
+                      "surface-container": "#1a1919",
+                      "on-surface": "#ffffff",
+                      "on-secondary": "#004d57",
+                      "on-primary": "#340090",
+                      "on-secondary-fixed-variant": "#005964",
+                      "on-secondary-container": "#e8fbff",
+                      "error": "#ff6e84",
+                      "secondary-container": "#006875",
+                      "on-tertiary-fixed-variant": "#721600",
+                      "inverse-on-surface": "#565554"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {},
+              "fontFamily": {
+                      "headline": ["Epilogue"],
+                      "body": ["Inter"],
+                      "label": ["Space Grotesk"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-glow-primary {
+            text-shadow: 0 0 15px rgba(182, 160, 255, 0.5);
+        }
+        .glass-card {
+            background: rgba(38, 38, 38, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .perspective-lg {
+            perspective: 2000px;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        html.light body {
+            background: #f7f8fb;
+            color: #16181d;
+        }
+        html.light .bg-background {
+            background-color: #f7f8fb !important;
+        }
+        html.light .bg-surface {
+            background-color: #ffffff !important;
+        }
+        html.light .bg-surface-container-low,
+        html.light .bg-surface-container-high,
+        html.light .bg-surface-container-highest {
+            background-color: #eef1f6 !important;
+        }
+        html.light .text-on-background,
+        html.light .text-on-surface {
+            color: #16181d !important;
+        }
+        html.light .text-on-surface-variant,
+        html.light .text-outline {
+            color: #5b6472 !important;
+        }
+        html.light .glass-card {
+            background: rgba(255, 255, 255, 0.78);
+            border-color: rgba(22, 24, 29, 0.12) !important;
+        }
+        html.light nav {
+            background: rgba(255, 255, 255, 0.88) !important;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.08) !important;
+        }
+        html.light #theme-toggle {
+            background: #16181d;
+            color: #ffffff;
+        }
+        html.light .brand-title {
+            color: #ffffff !important;
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+        }
+        html.light .hero-title {
+            color: #ffffff !important;
+            text-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/60 backdrop-blur-xl shadow-[0_8px_32px_0_rgba(0,0,0,0.3)] transition-colors duration-300 no-line">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-screen-2xl mx-auto">
+<div class="brand-title text-2xl font-black tracking-tighter text-[#b6a0ff] uppercase font-headline">SAY NO TO DRUGS</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-[#00e3fd] font-bold border-b-2 border-[#00e3fd] pb-1 font-headline tracking-tighter" href="#awareness">Awareness</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors font-headline tracking-tighter" href="#impact">Impact</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors font-headline tracking-tighter" href="#guidance">Guidance</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors font-headline tracking-tighter" href="#pledge">Pledge</a>
+</div>
+<div class="flex items-center gap-3">
+<button aria-label="Toggle light and dark mode" class="border border-outline-variant/30 px-3 py-2 rounded-full font-label text-xs uppercase tracking-wider hover:bg-surface transition-colors" id="theme-toggle" type="button">
+<span class="material-symbols-outlined align-middle text-base" id="theme-icon">light_mode</span>
+<span class="align-middle" id="theme-label">Light</span>
+</button>
+<button class="bg-gradient-to-r from-primary to-primary-dim text-on-primary-container px-6 py-2 rounded-full font-label font-bold text-sm tracking-wide uppercase hover:shadow-[0_0_15px_rgba(182,160,255,0.6)] transition-all active:scale-95" id="get-help-btn" type="button">
+                Get Help
+            </button>
+</div>
+</div>
+</nav>
+<main>
+<!-- HERO SECTION -->
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20" id="awareness">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/10 via-background to-secondary/10 z-0"></div>
+<!-- Decorative Gradients -->
+<div class="absolute -top-[10%] -left-[10%] w-[50%] h-[50%] bg-primary/20 blur-[120px] rounded-full animate-float"></div>
+<div class="absolute -bottom-[10%] -right-[10%] w-[50%] h-[50%] bg-secondary/20 blur-[120px] rounded-full animate-float" style="animation-delay: -3s"></div>
+<div class="relative z-10 text-center px-6 max-w-5xl mx-auto">
+<h1 class="hero-title font-headline text-5xl md:text-8xl font-black tracking-tighter mb-6 leading-none">
+                    SAY NO TO DRUGS.<br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary via-secondary to-primary-dim text-glow-primary">CHOOSE LIFE.</span>
+</h1>
+<p class="font-body text-xl md:text-2xl text-on-surface-variant max-w-3xl mx-auto mb-10 leading-relaxed">
+                    Your life is a masterpiece. Don't let addiction blur the frame. Reclaim your narrative and awaken to a vivid, drug-free reality.
+                </p>
+<div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+<button class="bg-gradient-to-r from-primary to-primary-dim text-on-primary-fixed px-10 py-5 rounded-full font-headline font-bold text-xl uppercase shadow-lg hover:shadow-primary/40 transition-all" id="take-pledge-btn" type="button">
+                        Take a Pledge
+                    </button>
+<button class="glass-card border border-outline-variant/20 px-10 py-5 rounded-full font-headline font-bold text-xl uppercase hover:bg-surface-variant transition-all" id="learn-more-btn" type="button">
+                        Learn More
+                    </button>
+</div>
+</div>
+</section>
+<!-- LIFE COMPARISON -->
+<section class="py-24 bg-surface-container-low overflow-hidden" id="impact">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Chaotic Side -->
+<div class="group relative h-[600px] rounded-3xl overflow-hidden cursor-crosshair">
+<img class="absolute inset-0 w-full h-full object-cover filter grayscale group-hover:grayscale-0 transition-all duration-1000 opacity-50" data-alt="abstract chaotic dark smoke and distorted shapes with neon glitch effects representing confusion and addiction" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBK3feIgMSmc9C35ihBuVYl-Rqv6TzNooW9N-K9BT7cQcdW78eM_GbJkEn-Z68wm53YG0kp2CV4MegczDFhhzcaihcmp2BXTMhHUE3Hid-DZffNLwYwXOPPxrr1mYCXEt5Ba30rQsC9U6jFmEnOOULMGTIF8wc1TpQxPWcdw7mJKr-Rk8GcKbmYFeL_gs-FasogOd8FQvUHIssdF8pSHZ_wdPMMuTCS7sX6YV1dIbkxh9sNEJdFKACINbIOakUsRBukWHLplNP0xhI"/>
+<div class="absolute inset-0 bg-background/60 group-hover:bg-background/20 transition-all duration-700"></div>
+<div class="absolute inset-0 p-12 flex flex-col justify-end">
+<span class="font-label text-error uppercase tracking-widest mb-2 font-bold">The Void</span>
+<h3 class="font-headline text-4xl font-black text-error-dim">LOST IN ADDICTION</h3>
+<p class="font-body text-on-surface-variant mt-4">Chaos, isolation, and a world stripped of its color. The cycle that steals your potential.</p>
+</div>
+</div>
+<!-- Vibrant Side -->
+<div class="group relative h-[600px] rounded-3xl overflow-hidden cursor-pointer">
+<img class="absolute inset-0 w-full h-full object-cover transform group-hover:scale-105 transition-all duration-1000" data-alt="joyful young man reaching towards the sun in a golden field with sharp focus and cinematic warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBs0RG19AjkF3Dr0AxpK_VjUi2EGVmK4FvbgYhSeEO4-g3Ww62WTrBVP6iuCvcC3aE-jDC9mb8ZSeghAIIxn0PBu4CNXVeLTVlaBtWnJ-tP-bWpp4ha4bBSVIwa15fFA27wtwi0eYxEH97RD172npLKpMNva0H1GFD9mj0xC8l_qTc1AnEkSwkvOhpl1VKCz7miF__XRIVsaloMLsqS0BdQjyOtuBAuAdhfPNYrhwj2twcBrnkv9LI7ghfruryvuZA_z8vkFsz5hZU"/>
+<div class="absolute inset-0 bg-primary-container/20 group-hover:bg-transparent transition-all duration-700"></div>
+<div class="absolute inset-0 p-12 flex flex-col justify-end">
+<span class="font-label text-secondary uppercase tracking-widest mb-2 font-bold">The Awakening</span>
+<h3 class="font-headline text-4xl font-black text-secondary">LIFE RECLAIMED</h3>
+<p class="font-body text-on-surface mt-4">Clarity, connection, and the freedom to define your own path. Every sunrise is a new choice.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- TYPES OF DRUGS GRID -->
+<section class="py-24 px-6 bg-surface">
+<div class="max-w-7xl mx-auto text-center mb-16">
+<h2 class="font-headline text-4xl md:text-5xl font-black tracking-tight mb-4">THE FACES OF DECEPTION</h2>
+<div class="h-1 w-24 bg-primary mx-auto mb-6"></div>
+</div>
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+<!-- Card 1 -->
+<div class="group glass-card p-8 rounded-3xl border border-outline-variant/10 hover:border-primary/50 transition-all hover:-translate-y-2">
+<span class="material-symbols-outlined text-primary text-5xl mb-6">wine_bar</span>
+<h4 class="font-headline text-xl font-bold mb-3">Alcohol</h4>
+<p class="font-body text-sm text-on-surface-variant">The silent depressant that masks as a social tool but erodes vital organs.</p>
+</div>
+<!-- Card 2 -->
+<div class="group glass-card p-8 rounded-3xl border border-outline-variant/10 hover:border-secondary/50 transition-all hover:-translate-y-2">
+<span class="material-symbols-outlined text-secondary text-5xl mb-6">psychology</span>
+<h4 class="font-headline text-xl font-bold mb-3">Cannabis</h4>
+<p class="font-body text-sm text-on-surface-variant">Alteration of memory, perception, and long-term cognitive focus.</p>
+</div>
+<!-- Card 3 -->
+<div class="group glass-card p-8 rounded-3xl border border-outline-variant/10 hover:border-tertiary/50 transition-all hover:-translate-y-2 lg:col-span-1">
+<span class="material-symbols-outlined text-tertiary text-5xl mb-6">bolt</span>
+<h4 class="font-headline text-xl font-bold mb-3">Cocaine</h4>
+<p class="font-body text-sm text-on-surface-variant">Extreme heart strain and instant chemical dependency traps.</p>
+</div>
+<!-- Card 4 -->
+<div class="group glass-card p-8 rounded-3xl border border-outline-variant/10 hover:border-error/50 transition-all hover:-translate-y-2">
+<span class="material-symbols-outlined text-error text-5xl mb-6">skull</span>
+<h4 class="font-headline text-xl font-bold mb-3">Heroin</h4>
+<p class="font-body text-sm text-on-surface-variant">Severe respiratory failure and complete structural brain changes.</p>
+</div>
+<!-- Card 5 -->
+<div class="group glass-card p-8 rounded-3xl border border-outline-variant/10 hover:border-primary-fixed-dim/50 transition-all hover:-translate-y-2">
+<span class="material-symbols-outlined text-primary-fixed-dim text-5xl mb-6">science</span>
+<h4 class="font-headline text-xl font-bold mb-3">Synthetic</h4>
+<p class="font-body text-sm text-on-surface-variant">Unpredictable lab chemicals with high risk of sudden overdose.</p>
+</div>
+</div>
+</section>
+<!-- EFFECTS INFOGRAPHIC -->
+<section class="py-24 bg-surface-container-high relative">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-headline text-5xl font-black leading-tight mb-8">THE PRICE OF<br/>A MOMENTARY ESCAPE</h2>
+<div class="space-y-10">
+<!-- Stat 1 -->
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-label font-bold uppercase tracking-widest text-primary">Physical Decay</span>
+<span class="font-headline font-bold">85%</span>
+</div>
+<div class="h-2 w-full bg-surface rounded-full overflow-hidden">
+<div class="h-full bg-primary" style="width: 85%"></div>
+</div>
+<p class="mt-3 text-on-surface-variant text-sm">Chronic damage to the liver, heart, and central nervous system.</p>
+</div>
+<!-- Stat 2 -->
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-label font-bold uppercase tracking-widest text-secondary">Mental Erosion</span>
+<span class="font-headline font-bold">72%</span>
+</div>
+<div class="h-2 w-full bg-surface rounded-full overflow-hidden">
+<div class="h-full bg-secondary" style="width: 72%"></div>
+</div>
+<p class="mt-3 text-on-surface-variant text-sm">Increased rates of anxiety, depression, and permanent psychosis.</p>
+</div>
+<!-- Stat 3 -->
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-label font-bold uppercase tracking-widest text-error">Social Isolation</span>
+<span class="font-headline font-bold">94%</span>
+</div>
+<div class="h-2 w-full bg-surface rounded-full overflow-hidden">
+<div class="h-full bg-error" style="width: 94%"></div>
+</div>
+<p class="mt-3 text-on-surface-variant text-sm">Breakdown of family structures and career opportunities.</p>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -inset-4 bg-primary/20 blur-[80px] rounded-full"></div>
+<img class="relative rounded-3xl shadow-2xl grayscale hover:grayscale-0 transition-all duration-700 aspect-[4/5] object-cover" data-alt="close-up of a human eye with vibrant purple and cyan reflection looking intense and focused" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJsLDBDoVRBf1gc-4678WAetZE2Ofpb2bHVRl15WxYAPx4BRyJJxayLFjbevhQMGDH6t2CyAv3sp_3KtSu0RB3aFvNtaSvLgoE_gKk8HDRThWvrNQ2vkDjhRAc4Cn-qtU9N8s2Z9kBrQD7DSLjo05yuaZ5CLbQBoKWjwHpAybwiENxflG3cVYMwrVCX84Bl4NIoZohhS5YpBpSV5hgnPbl6Gg6Lo5DJ6eEqZn3w5_T24bn47TxjGl6OhH7cbZed1Q4xjTp014sfs4"/>
+</div>
+</div>
+</section>
+<!-- HOW TO SAY NO -->
+<section class="py-24 px-6 bg-background" id="guidance">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-20">
+<h2 class="font-headline text-5xl font-black mb-4">YOUR SHIELD OF STRENGTH</h2>
+<p class="font-body text-on-surface-variant text-lg">Practical steps to maintain your freedom in a pressured world.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Step 1 -->
+<div class="glass-card p-10 rounded-[2rem] border-b-4 border-primary relative group overflow-hidden">
+<div class="absolute -top-10 -right-10 text-9xl font-black text-primary/5 select-none">01</div>
+<h4 class="font-headline text-2xl font-bold mb-4">Be Confident</h4>
+<p class="font-body text-on-surface-variant leading-relaxed">A simple, firm "No" is your most powerful tool. You don't owe anyone an explanation for your health.</p>
+</div>
+<!-- Step 2 -->
+<div class="glass-card p-10 rounded-[2rem] border-b-4 border-secondary relative group overflow-hidden">
+<div class="absolute -top-10 -right-10 text-9xl font-black text-secondary/5 select-none">02</div>
+<h4 class="font-headline text-2xl font-bold mb-4">Avoid Risk</h4>
+<p class="font-body text-on-surface-variant leading-relaxed">Recognize trigger environments. If a situation feels wrong, you have the right to walk away immediately.</p>
+</div>
+<!-- Step 3 -->
+<div class="glass-card p-10 rounded-[2rem] border-b-4 border-tertiary relative group overflow-hidden">
+<div class="absolute -top-10 -right-10 text-9xl font-black text-tertiary/5 select-none">03</div>
+<h4 class="font-headline text-2xl font-bold mb-4">Choose Company</h4>
+<p class="font-body text-on-surface-variant leading-relaxed">Surround yourself with people who value your potential and respect your boundaries.</p>
+</div>
+<!-- Step 4 -->
+<div class="glass-card p-10 rounded-[2rem] border-b-4 border-error relative group overflow-hidden">
+<div class="absolute -top-10 -right-10 text-9xl font-black text-error/5 select-none">04</div>
+<h4 class="font-headline text-2xl font-bold mb-4">Seek Help</h4>
+<p class="font-body text-on-surface-variant leading-relaxed">Asking for support is an act of bravery, not weakness. Professional guidance is a call away.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- REALITY/STATS -->
+<section class="py-32 bg-primary relative overflow-hidden">
+<div class="absolute inset-0 mix-blend-overlay opacity-20">
+<img class="w-full h-full object-cover" data-alt="abstract digital network representing global statistics and data connectivity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClGJIDnOW06nNzJJEVK4imLSYAJ6UmqWNDoI84bBZHuXqP60gHEuZuvLtx9sopP0ldfJfbYBfLQIDAXOrd-H0wHgI33LdUtY_i1B7s2oanrSfNJdekwGxks_zf6pLeg7LLVstyOkFkCxykrThRVHuObn3g_rayxBFJ_GP1O3kxzupINBYHjgzEoyqy_N0b7o6gaih_21JCg_cCz0A-2af8D4xooH-P5GGwoQ3J_uy4Vqe1UGXinkJCS3MupdIHET2R-ZIiSp3r_Xg"/>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 text-center text-on-primary">
+<div>
+<div class="font-headline text-7xl font-black tracking-tighter mb-2">35M+</div>
+<div class="font-label font-bold uppercase tracking-widest text-on-primary-container">Lives Affected Yearly</div>
+</div>
+<div>
+<div class="font-headline text-7xl font-black tracking-tighter mb-2">1 IN 5</div>
+<div class="font-label font-bold uppercase tracking-widest text-on-primary-container">Youth Exposed Risk</div>
+</div>
+<div>
+<div class="font-headline text-7xl font-black tracking-tighter mb-2">$500B</div>
+<div class="font-label font-bold uppercase tracking-widest text-on-primary-container">Economic Impact Global</div>
+</div>
+</div>
+</section>
+<!-- TESTIMONIAL -->
+<section class="py-24 px-6 bg-surface-container-low">
+<div class="max-w-4xl mx-auto">
+<div class="glass-card p-12 md:p-20 rounded-[3rem] text-center border border-outline-variant/10">
+<span class="material-symbols-outlined text-secondary text-6xl mb-8" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<p class="font-headline text-2xl md:text-3xl font-bold leading-relaxed mb-10 italic">
+                        "I thought the high was the answer to my pain, but it was just a louder way of screaming. When I finally said no, the world became silent for the first time. In that silence, I found myself again."
+                    </p>
+<div class="flex items-center justify-center gap-4">
+<div class="w-16 h-16 rounded-full overflow-hidden border-2 border-primary">
+<img class="w-full h-full object-cover" data-alt="portrait of a resilient man looking forward with a hopeful expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6OnLtCNuphEZCn1SkASeVQZN511gRvGpwQc2jvCj6z33mDei-sJWHNXOnQh3fraaG9bpstxC3j6L1nxTTPlL5sPDkxdnGwIcYsBDi1iL_UvclXR7o2MfFWa2Wb3DPrsvcGEDu8XgsudrPZ1A6A5E4v81R9PWy-MQhUmeSSogykO4FwSScZUcBRRjUZsIcttgwj444ZypWaygS8-WLN1Lkee1hlK2WJsWp16pGKln6O_GnRrKptdzQ9J-nZOFB5DgaFrb6uXJXc2o"/>
+</div>
+<div class="text-left">
+<div class="font-headline font-bold text-xl">Marcus Chen</div>
+<div class="font-label text-sm text-on-surface-variant uppercase tracking-widest">Recovered 4 Years</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- PLEDGE SECTION -->
+<section class="py-32 px-6 bg-background relative overflow-hidden" id="pledge">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[1px] bg-gradient-to-r from-transparent via-primary to-transparent"></div>
+<div class="max-w-3xl mx-auto text-center relative z-10">
+<h2 class="font-headline text-5xl md:text-7xl font-black mb-8 leading-none">COMMIT TO<br/>YOUR FUTURE</h2>
+<p class="font-body text-xl text-on-surface-variant mb-12">By taking this pledge, you aren't just saying no to a substance; you are saying yes to every dream, every relationship, and every moment of your potential.</p>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<input class="w-full bg-surface-container-highest border-none rounded-2xl py-4 px-6 text-on-surface focus:ring-2 focus:ring-secondary placeholder:text-outline transition-all" placeholder="Your Name" type="text"/>
+<input class="w-full bg-surface-container-highest border-none rounded-2xl py-4 px-6 text-on-surface focus:ring-2 focus:ring-secondary placeholder:text-outline transition-all" placeholder="Your Email" type="email"/>
+</div>
+<button class="w-full bg-gradient-to-r from-primary via-secondary to-primary-dim text-on-primary-fixed py-6 rounded-full font-headline font-black text-2xl uppercase tracking-tight shadow-[0_0_40px_rgba(182,160,255,0.3)] hover:scale-[1.02] active:scale-95 transition-all" type="submit">
+                        I CHOOSE A DRUG-FREE LIFE
+                    </button>
+<p class="hidden text-sm font-label text-secondary uppercase tracking-widest" id="pledge-status">Pledge submitted. Stay strong, you are not alone.</p>
+<p class="text-xs font-label text-outline uppercase tracking-widest">Join 124,592 others who have pledged this month.</p>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low w-full py-12 px-6 mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-7xl mx-auto">
+<div class="flex flex-col items-center md:items-start">
+<div class="brand-title text-xl font-black text-[#b6a0ff] font-headline">SAY NO TO DRUGS</div>
+<div class="text-[#b6a0ff] font-label text-[10px] tracking-[0.2em] mt-1">RECLAIM YOUR CINEMATIC REALITY</div>
+</div>
+<div class="flex gap-8">
+<a class="text-on-surface-variant hover:text-[#b6a0ff] transition-colors font-body text-sm" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-[#b6a0ff] transition-colors font-body text-sm font-bold text-error" href="#">Crisis Hotline</a>
+<a class="text-on-surface-variant hover:text-[#b6a0ff] transition-colors font-body text-sm" href="#">Resources</a>
+<a class="text-on-surface-variant hover:text-[#b6a0ff] transition-colors font-body text-sm" href="#">Volunteer</a>
+</div>
+<div class="text-on-surface-variant font-body text-xs text-center md:text-right leading-relaxed">
+                © 2024 SAY NO TO DRUGS.<br/>ALL RIGHTS RESERVED.
+            </div>
+</div>
+</footer>
+<script>
+        (function () {
+            const root = document.documentElement;
+            const themeToggle = document.getElementById("theme-toggle");
+            const themeIcon = document.getElementById("theme-icon");
+            const themeLabel = document.getElementById("theme-label");
+
+            function applyTheme(theme) {
+                const isLight = theme === "light";
+                root.classList.toggle("light", isLight);
+                root.classList.toggle("dark", !isLight);
+                themeIcon.textContent = isLight ? "dark_mode" : "light_mode";
+                themeLabel.textContent = isLight ? "Dark" : "Light";
+                localStorage.setItem("theme", theme);
+            }
+
+            applyTheme(localStorage.getItem("theme") === "light" ? "light" : "dark");
+
+            themeToggle.addEventListener("click", function () {
+                applyTheme(root.classList.contains("light") ? "dark" : "light");
+            });
+
+            function scrollToSection(id) {
+                const section = document.getElementById(id);
+                if (section) {
+                    section.scrollIntoView({ behavior: "smooth", block: "start" });
+                }
+            }
+
+            document.getElementById("get-help-btn").addEventListener("click", function () {
+                scrollToSection("pledge");
+            });
+
+            document.getElementById("take-pledge-btn").addEventListener("click", function () {
+                scrollToSection("pledge");
+            });
+
+            document.getElementById("learn-more-btn").addEventListener("click", function () {
+                scrollToSection("impact");
+            });
+
+            const pledgeForm = document.querySelector("#pledge form");
+            const pledgeStatus = document.getElementById("pledge-status");
+
+            pledgeForm.addEventListener("submit", function (event) {
+                event.preventDefault();
+                pledgeStatus.classList.remove("hidden");
+                pledgeForm.reset();
+            });
+        })();
+    </script>
+</body></html>
